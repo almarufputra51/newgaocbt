@@ -2362,10 +2362,11 @@
 
     /* ================= KONFIGURASI SUPABASE (WAJIB DIISI SEBELUM UPLOAD KE GITHUB) ================= */
     const SUPABASE_CONFIG = {
-      url: 'https://kofwqtxqhnskoqbtjoio.supabase.co',
-      anon_key: 'sb_publishable_IWz5IAP3YgqY58tJ_BoJBQ_RHwgu9vO',
-      bucket: 'cbt-assets'
+      URL: 'https://kofwqtxqhnskoqbtjoio.supabase.co',
+      ANON_KEY: 'sb_publishable_IWz5IAP3YgqY58tJ_BoJBQ_RHwgu9vO',
+      BUCKET: 'cbt-assets'
     };
+
 
     function getSupabaseConfig() {
       const url = (SUPABASE_CONFIG.url || '').replace(/\/+$/, '');
