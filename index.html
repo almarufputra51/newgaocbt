@@ -834,6 +834,128 @@
       }
       body.printing-custom-area .card { border: none !important; padding: 0 !important; }
     }
+
+    /* ================= PERBAIKAN PRESISI HEADER TAMPILAN HP ================= */
+    @media (max-width: 768px) {
+      /* 1. Topbar Dashboard Guru */
+      .topbar {
+        height: auto;
+        min-height: 56px;
+        padding: 8px 12px;
+        gap: 8px;
+      }
+      .topbar-left {
+        gap: 10px;
+        min-width: 0;
+        flex: 1;
+      }
+      #topbarSchoolTitle {
+        font-size: 13px;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      .topbar-user {
+        gap: 6px;
+        flex-shrink: 0;
+      }
+      .user-badge {
+        padding: 5px 10px;
+        font-size: 11px;
+        max-width: 135px;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      .topbar-user .btn-sm {
+        padding: 6px 9px;
+        font-size: 0;
+      }
+      .topbar-user .btn-sm i {
+        font-size: 13px;
+        margin: 0;
+      }
+
+      /* 2. Topbar Dashboard Siswa */
+      #studentDashboardView .topbar {
+        padding: 10px 12px;
+        flex-wrap: nowrap;
+      }
+      #studentDashboardView .topbar > div:first-child {
+        min-width: 0;
+        flex: 1;
+        gap: 8px !important;
+      }
+      #studentTopLogo {
+        width: 32px !important;
+        height: 32px !important;
+        flex-shrink: 0;
+      }
+      #studentTopSchool {
+        font-size: 13px !important;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      #studentTopSub {
+        font-size: 10.5px !important;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      #studentDashboardView .topbar > div:last-child {
+        gap: 6px !important;
+        flex-shrink: 0;
+      }
+      #studentProfileBadge {
+        display: none;
+      }
+
+      /* 3. Header Ruang Pengerjaan Ujian Siswa */
+      .exam-header {
+        padding: 10px 12px;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+      }
+      .exam-header > div:first-child {
+        width: 100%;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+        padding-bottom: 6px;
+      }
+      #runnerExamTitle {
+        font-size: 14px !important;
+        line-height: 1.3;
+      }
+      #runnerStudentIdentity {
+        font-size: 11px !important;
+        margin-top: 2px;
+      }
+      .exam-header > div:last-child {
+        width: 100%;
+        justify-content: space-between;
+        gap: 8px !important;
+        flex-wrap: wrap;
+      }
+      #autoSaveIndicator {
+        font-size: 11px !important;
+        padding: 5px 9px !important;
+        flex: 1;
+        text-align: center;
+      }
+      #cheatWarningBadge {
+        font-size: 11px !important;
+        padding: 5px 9px !important;
+        width: 100%;
+        text-align: center;
+      }
+      .exam-timer-box {
+        padding: 6px 12px;
+        font-size: 15px;
+        border-radius: 8px;
+        margin-left: auto;
+      }
+    }
   </style>
 </head>
 <body>
@@ -2361,7 +2483,7 @@
     }
 
     /* ================= KONFIGURASI SUPABASE (WAJIB DIISI SEBELUM UPLOAD KE GITHUB) ================= */
-    const SUPABASE_CONFIG = {
+   const SUPABASE_CONFIG = {
       url: 'https://divyuyjqhsxfijztgorn.supabase.co',      // Ganti dengan Project URL Supabase Anda
       anonKey: 'sb_publishable_pQKwwuTLStkTdgKF6PO4nA_BZkfk-7K',       // Ganti dengan anon public key Supabase Anda
       bucket: 'cbt-assets'
